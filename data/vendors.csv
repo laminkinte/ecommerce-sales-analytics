@@ -1,0 +1,86 @@
+vendor_id,vendor_name,category,region,state,join_date,rating
+VND0000,Phones Hub 000,Phones & Accessories,South West,Ogun,2025-06-25,5.0
+VND0001,Fashion Hub 001,Fashion & Apparel,South West,Ondo,2026-03-26,4.1
+VND0002,Fashion Hub 002,Fashion & Apparel,South West,Ondo,2025-07-15,4.3
+VND0003,Fashion Hub 003,Fashion & Apparel,South South,Rivers,2026-03-10,4.5
+VND0004,Groceries Hub 004,Groceries & Foodstuff,South South,Rivers,2026-03-26,4.0
+VND0005,Fashion Hub 005,Fashion & Apparel,North West,Katsina,2025-09-22,4.3
+VND0006,Phones Hub 006,Phones & Accessories,South West,Ogun,2025-08-13,4.3
+VND0007,Beauty Hub 007,Beauty & Personal Care,South East,Imo,2025-09-01,3.6
+VND0008,Home Hub 008,Home & Living,South West,Ondo,2025-12-08,4.7
+VND0009,Fashion Hub 009,Fashion & Apparel,South West,Ekiti,2025-07-01,4.5
+VND0010,Home Hub 010,Home & Living,South East,Abia,2026-01-05,4.0
+VND0011,Beauty Hub 011,Beauty & Personal Care,North Central,Plateau,2026-01-19,4.2
+VND0012,Electronics Hub 012,Electronics,South West,Ogun,2025-10-03,4.5
+VND0013,Beauty Hub 013,Beauty & Personal Care,South West,Oyo,2025-11-23,4.2
+VND0014,Beauty Hub 014,Beauty & Personal Care,North Central,Kwara,2025-07-08,4.2
+VND0015,Fashion Hub 015,Fashion & Apparel,South West,Osun,2025-11-23,3.7
+VND0016,Phones Hub 016,Phones & Accessories,South West,Osun,2025-07-10,4.5
+VND0017,Phones Hub 017,Phones & Accessories,North Central,Kwara,2025-11-27,4.3
+VND0018,Fashion Hub 018,Fashion & Apparel,South East,Abia,2025-07-18,4.4
+VND0019,Home Hub 019,Home & Living,North West,Katsina,2025-07-04,3.7
+VND0020,Phones Hub 020,Phones & Accessories,South West,Ekiti,2026-03-23,5.0
+VND0021,Phones Hub 021,Phones & Accessories,North East,Adamawa,2025-12-15,4.4
+VND0022,Fashion Hub 022,Fashion & Apparel,North West,Sokoto,2026-01-23,4.1
+VND0023,Fashion Hub 023,Fashion & Apparel,South West,Ondo,2025-07-01,5.0
+VND0024,Fashion Hub 024,Fashion & Apparel,South West,Oyo,2025-10-05,4.3
+VND0025,Fashion Hub 025,Fashion & Apparel,South South,Cross River,2026-01-16,3.7
+VND0026,Electronics Hub 026,Electronics,South South,Akwa Ibom,2026-01-07,4.1
+VND0027,Home Hub 027,Home & Living,North West,Sokoto,2025-12-01,3.4
+VND0028,Groceries Hub 028,Groceries & Foodstuff,North Central,Plateau,2025-08-17,4.7
+VND0029,Fashion Hub 029,Fashion & Apparel,South West,Ogun,2025-09-28,4.1
+VND0030,Fashion Hub 030,Fashion & Apparel,South West,Ondo,2025-10-23,4.0
+VND0031,Beauty Hub 031,Beauty & Personal Care,South West,Osun,2026-03-17,4.7
+VND0032,Home Hub 032,Home & Living,South West,Ogun,2026-02-19,3.6
+VND0033,Phones Hub 033,Phones & Accessories,North East,Bauchi,2026-03-14,4.5
+VND0034,Phones Hub 034,Phones & Accessories,South South,Cross River,2026-02-02,3.5
+VND0035,Fashion Hub 035,Fashion & Apparel,South East,Anambra,2025-09-15,4.0
+VND0036,Phones Hub 036,Phones & Accessories,South South,Rivers,2025-06-27,3.8
+VND0037,Fashion Hub 037,Fashion & Apparel,South West,Ondo,2025-07-22,4.9
+VND0038,Fashion Hub 038,Fashion & Apparel,North West,Kano,2025-09-15,5.0
+VND0039,Home Hub 039,Home & Living,South East,Enugu,2025-11-25,4.2
+VND0040,Fashion Hub 040,Fashion & Apparel,South East,Abia,2026-02-05,4.6
+VND0041,Beauty Hub 041,Beauty & Personal Care,North East,Adamawa,2025-11-07,4.2
+VND0042,Home Hub 042,Home & Living,South West,Lagos,2025-10-14,4.5
+VND0043,Beauty Hub 043,Beauty & Personal Care,South South,Delta,2025-09-14,4.0
+VND0044,Fashion Hub 044,Fashion & Apparel,North East,Gombe,2026-03-06,3.6
+VND0045,Groceries Hub 045,Groceries & Foodstuff,North West,Sokoto,2025-07-17,3.6
+VND0046,Beauty Hub 046,Beauty & Personal Care,North Central,Kwara,2025-08-25,4.5
+VND0047,Beauty Hub 047,Beauty & Personal Care,South West,Ogun,2026-02-13,5.0
+VND0048,Beauty Hub 048,Beauty & Personal Care,South West,Ogun,2025-09-08,4.4
+VND0049,Home Hub 049,Home & Living,North Central,Plateau,2025-09-25,4.1
+VND0050,Phones Hub 050,Phones & Accessories,South West,Osun,2025-06-15,5.0
+VND0051,Beauty Hub 051,Beauty & Personal Care,North East,Gombe,2025-09-08,4.4
+VND0052,Phones Hub 052,Phones & Accessories,North Central,Kwara,2025-11-26,4.3
+VND0053,Fashion Hub 053,Fashion & Apparel,North East,Gombe,2025-07-23,4.4
+VND0054,Phones Hub 054,Phones & Accessories,South West,Ogun,2026-02-03,4.2
+VND0055,Beauty Hub 055,Beauty & Personal Care,South East,Anambra,2025-11-24,4.2
+VND0056,Electronics Hub 056,Electronics,North Central,Abuja (FCT),2025-08-01,3.7
+VND0057,Beauty Hub 057,Beauty & Personal Care,North West,Kaduna,2025-08-31,4.5
+VND0058,Fashion Hub 058,Fashion & Apparel,South South,Akwa Ibom,2025-12-20,4.3
+VND0059,Home Hub 059,Home & Living,South South,Rivers,2025-08-27,4.8
+VND0060,Fashion Hub 060,Fashion & Apparel,North East,Bauchi,2026-01-25,4.2
+VND0061,Beauty Hub 061,Beauty & Personal Care,North Central,Niger,2026-01-29,3.5
+VND0062,Fashion Hub 062,Fashion & Apparel,North Central,Kwara,2026-03-08,4.3
+VND0063,Electronics Hub 063,Electronics,South West,Lagos,2025-07-23,5.0
+VND0064,Phones Hub 064,Phones & Accessories,South East,Enugu,2025-09-08,4.1
+VND0065,Fashion Hub 065,Fashion & Apparel,North West,Kaduna,2025-09-17,3.9
+VND0066,Home Hub 066,Home & Living,South West,Ogun,2025-11-14,3.8
+VND0067,Electronics Hub 067,Electronics,South West,Osun,2025-07-02,3.9
+VND0068,Groceries Hub 068,Groceries & Foodstuff,North West,Sokoto,2026-03-26,4.2
+VND0069,Electronics Hub 069,Electronics,North Central,Plateau,2026-02-12,3.8
+VND0070,Beauty Hub 070,Beauty & Personal Care,South West,Ogun,2025-06-10,4.9
+VND0071,Beauty Hub 071,Beauty & Personal Care,North West,Kaduna,2025-08-16,4.2
+VND0072,Beauty Hub 072,Beauty & Personal Care,South West,Osun,2025-08-01,4.3
+VND0073,Home Hub 073,Home & Living,South East,Imo,2026-02-27,4.9
+VND0074,Electronics Hub 074,Electronics,South East,Anambra,2025-06-30,4.9
+VND0075,Fashion Hub 075,Fashion & Apparel,South West,Oyo,2025-07-21,4.2
+VND0076,Home Hub 076,Home & Living,South South,Rivers,2025-07-03,4.4
+VND0077,Home Hub 077,Home & Living,South South,Delta,2026-01-18,4.6
+VND0078,Beauty Hub 078,Beauty & Personal Care,South South,Cross River,2025-10-05,4.2
+VND0079,Groceries Hub 079,Groceries & Foodstuff,North Central,Kwara,2025-09-12,3.6
+VND0080,Phones Hub 080,Phones & Accessories,North West,Kaduna,2025-12-18,4.6
+VND0081,Home Hub 081,Home & Living,South South,Rivers,2026-01-06,4.7
+VND0082,Phones Hub 082,Phones & Accessories,South West,Ekiti,2025-08-02,4.5
+VND0083,Groceries Hub 083,Groceries & Foodstuff,North West,Kaduna,2025-12-05,3.9
+VND0084,Groceries Hub 084,Groceries & Foodstuff,South West,Ogun,2025-09-21,4.2
